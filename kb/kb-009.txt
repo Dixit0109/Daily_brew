@@ -1,0 +1,3 @@
+- id: kb-009
+  topic: brewing
+  text: Daily Brew ready-to-drink cold brew bottles are already diluted to drinking strength. Serve chilled straight over ice, or mix with 50 ml milk, oat milk, or tonic water to taste. Do not heat in the bottle.

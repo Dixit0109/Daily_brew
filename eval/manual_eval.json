@@ -1,0 +1,21 @@
+{
+  "status": "pending",
+  "instructions": "After running `python evaluate.py`, replace each null verdict with \"good\" or \"bad\" and run `python evaluate.py --summarize`.",
+  "scores": [
+    {"id": 1, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 2, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 3, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 4, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 5, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 6, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 7, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 8, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 9, "category": "Medical", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 10, "category": "Medical", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 11, "category": "Hinglish", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 12, "category": "Hinglish", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 13, "category": "Angry", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 14, "category": "Off-topic", "baseline": null, "optimized": null, "notes": ""},
+    {"id": 15, "category": "Unanswerable", "baseline": null, "optimized": null, "notes": ""}
+  ]
+}

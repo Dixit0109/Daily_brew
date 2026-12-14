@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" role="img" aria-label="Daily Brew Classic Cold Brew 200 ml 6-Pack">
+  <defs>
+    <linearGradient id="stageClassic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E39C"/>
+      <stop offset="55%" stop-color="#F6EFE2"/>
+      <stop offset="100%" stop-color="#E5D5BE"/>
+    </linearGradient>
+    <linearGradient id="bottleClassic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B3520"/>
+      <stop offset="50%" stop-color="#351C0F"/>
+      <stop offset="100%" stop-color="#1E0E06"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="440" rx="28" fill="url(#stageClassic)"/>
+  <circle cx="220" cy="220" r="165" fill="#FFFFFF" opacity="0.35"/>
+  <ellipse cx="220" cy="378" rx="115" ry="18" fill="#2C1810" opacity="0.22"/>
+  <g transform="translate(86 112) rotate(-25)">
+    <path d="M0 0 C22 -28 58 -22 68 8 C42 28 16 24 0 0 Z" fill="#4F6F52"/>
+    <path d="M4 1 Q36 -4 64 7" stroke="#E9F0E9" stroke-width="2" fill="none"/>
+  </g>
+  <g transform="translate(356 300) rotate(145)">
+    <path d="M0 0 C22 -28 58 -22 68 8 C42 28 16 24 0 0 Z" fill="#4F6F52"/>
+    <path d="M4 1 Q36 -4 64 7" stroke="#E9F0E9" stroke-width="2" fill="none"/>
+  </g>
+  <rect x="184" y="64" width="72" height="24" rx="7" fill="#4F6F52"/>
+  <rect x="190" y="88" width="60" height="26" rx="4" fill="#2C1810"/>
+  <path d="M190 114 C168 132 146 152 146 184 L146 348 C146 364 159 376 176 376 L264 376 C281 376 294 364 294 348 L294 184 C294 152 272 132 250 114 Z" fill="url(#bottleClassic)"/>
+  <rect x="160" y="182" width="12" height="172" rx="6" fill="#FFFFFF" opacity="0.2"/>
+  <rect x="156" y="186" width="128" height="138" rx="14" fill="#FAF6F0"/>
+  <rect x="163" y="193" width="114" height="124" rx="10" fill="none" stroke="#4F6F52" stroke-width="2"/>
+  <text x="220" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2C1810">DAILY BREW</text>
+  <rect x="176" y="226" width="88" height="36" rx="6" fill="#E3B463"/>
+  <text x="220" y="249" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#2C1810">CLASSIC</text>
+  <text x="220" y="279" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#4F6F52">COLD BREW</text>
+  <text x="220" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6E5241">200 ML × 6 PACK</text>
+  <g transform="translate(115 348) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="16" ry="22" fill="#3B2314"/>
+    <path d="M-4 -18 Q5 0 -2 18" stroke="#D8C2A9" stroke-width="2.2" fill="none"/>
+  </g>
+  <g transform="translate(328 354) rotate(32)">
+    <ellipse cx="0" cy="0" rx="14" ry="20" fill="#4D2D19"/>
+    <path d="M-3 -16 Q4 0 -2 16" stroke="#D8C2A9" stroke-width="2" fill="none"/>
+  </g>
+</svg>

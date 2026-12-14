@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-label="Iced Black Cold Brew Glass">
+  <defs>
+    <radialGradient id="glowBack" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B97A42" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4E3426" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brewBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5E2D12"/>
+      <stop offset="40%" stop-color="#281107"/>
+      <stop offset="100%" stop-color="#120703"/>
+    </linearGradient>
+    <linearGradient id="iceGloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7D3A8" stop-opacity="0.78"/>
+      <stop offset="45%" stop-color="#B9743E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3E1B0A" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="16%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="84%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <circle cx="180" cy="230" r="165" fill="url(#glowBack)"/>
+  <ellipse cx="180" cy="396" rx="92" ry="18" fill="#180A04" opacity="0.6"/>
+  <!-- Tall can-shaped cold brew glass -->
+  <path d="M110 72 C110 56 125 48 180 48 C235 48 250 56 250 72 L254 358 C254 378 238 392 180 392 C122 392 106 378 106 358 Z" fill="url(#brewBody)" stroke="#C89E75" stroke-opacity="0.55" stroke-width="2.5"/>
+  <!-- Amber translucency glow inside coffee -->
+  <ellipse cx="155" cy="180" rx="34" ry="85" fill="#9E4F1D" opacity="0.42"/>
+  <ellipse cx="206" cy="255" rx="28" ry="70" fill="#8A4117" opacity="0.35"/>
+  <!-- Floating & submerged ice cubes -->
+  <rect x="118" y="64" width="54" height="50" rx="11" transform="rotate(-9 145 89)" fill="url(#iceGloss)" stroke="#FFE8CC" stroke-opacity="0.65"/>
+  <rect x="176" y="60" width="58" height="52" rx="11" transform="rotate(11 205 86)" fill="url(#iceGloss)" stroke="#FFE8CC" stroke-opacity="0.65"/>
+  <rect x="132" y="122" width="56" height="54" rx="11" transform="rotate(14 160 149)" fill="url(#iceGloss)" stroke="#F5C794" stroke-opacity="0.45"/>
+  <rect x="184" y="150" width="52" height="52" rx="11" transform="rotate(-14 210 176)" fill="url(#iceGloss)" stroke="#F5C794" stroke-opacity="0.38"/>
+  <rect x="122" y="210" width="58" height="54" rx="12" transform="rotate(-6 151 237)" fill="url(#iceGloss)" stroke="#E3A56D" stroke-opacity="0.3"/>
+  <rect x="178" y="248" width="56" height="54" rx="12" transform="rotate(16 206 275)" fill="url(#iceGloss)" stroke="#E3A56D" stroke-opacity="0.28"/>
+  <!-- Top liquid rim -->
+  <ellipse cx="180" cy="70" rx="68" ry="11" fill="#A9602E" opacity="0.62"/>
+  <!-- Glass vertical shine + condensation droplets -->
+  <path d="M122 86 L120 356" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.32"/>
+  <path d="M236 92 L238 352" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.22"/>
+  <circle cx="144" cy="194" r="2.5" fill="#FFF" opacity="0.55"/>
+  <circle cx="212" cy="134" r="3" fill="#FFF" opacity="0.5"/>
+  <circle cx="195" cy="295" r="2.2" fill="#FFF" opacity="0.45"/>
+  <circle cx="138" cy="316" r="2.8" fill="#FFF" opacity="0.4"/>
+  <path d="M110 72 C110 56 125 48 180 48 C235 48 250 56 250 72 L254 358 C254 378 238 392 180 392 C122 392 106 378 106 358 Z" fill="url(#glassEdge)"/>
+</svg>

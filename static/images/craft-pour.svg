@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Chilled Pour Over Ice">
+  <defs>
+    <linearGradient id="bgPour" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F6F52"/>
+      <stop offset="100%" stop-color="#2F4933"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="18" fill="url(#bgPour)"/>
+  <circle cx="95" cy="175" r="95" fill="#E3B463" opacity="0.18"/>
+  <!-- Iced tumbler -->
+  <path d="M138 66 L222 66 L212 182 C210 192 200 198 180 198 C160 198 150 192 148 182 Z" fill="#2A140A" stroke="#FAF6F0" stroke-opacity="0.7" stroke-width="2.5"/>
+  <rect x="148" y="76" width="32" height="32" rx="7" transform="rotate(-10 164 92)" fill="#FAF6F0" fill-opacity="0.55"/>
+  <rect x="182" y="80" width="30" height="30" rx="7" transform="rotate(12 197 95)" fill="#FAF6F0" fill-opacity="0.55"/>
+  <!-- Cream ribbon -->
+  <path d="M148 122 Q180 144 212 126 L210 182 C208 192 198 196 180 196 C162 196 152 192 150 182 Z" fill="#F2DEC4" opacity="0.75"/>
+  <path d="M180 14 L180 74" stroke="#3B1C0D" stroke-width="7" stroke-linecap="round"/>
+</svg>

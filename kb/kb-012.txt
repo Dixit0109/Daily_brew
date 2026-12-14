@@ -1,0 +1,3 @@
+- id: kb-012
+  topic: caffeine
+  text: Both Classic Cold Brew and Hazelnut Cold Brew contain about 150 mg caffeine per 200 ml bottle. Daily Brew does not currently offer a decaf cold brew bottle; customers sensitive to caffeine can choose a single cup of instant coffee (about 60 mg).

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Chikmagalur Arabica Coffee Beans">
+  <defs>
+    <linearGradient id="bgBeans" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E2314"/>
+      <stop offset="100%" stop-color="#1E0F08"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="18" fill="url(#bgBeans)"/>
+  <circle cx="290" cy="45" r="90" fill="#8F5930" opacity="0.22"/>
+  <g fill="#5B331B" stroke="#8C5633" stroke-width="1.5">
+    <g transform="translate(88 92) rotate(-25)"><ellipse rx="24" ry="34"/><path d="M-5 -27 Q8 0 -3 27" fill="none" stroke="#220F07" stroke-width="3"/></g>
+    <g transform="translate(152 126) rotate(22)"><ellipse rx="26" ry="36"/><path d="M-5 -29 Q8 0 -3 29" fill="none" stroke="#220F07" stroke-width="3"/></g>
+    <g transform="translate(216 86) rotate(-14)"><ellipse rx="24" ry="34"/><path d="M-5 -27 Q8 0 -3 27" fill="none" stroke="#220F07" stroke-width="3"/></g>
+    <g transform="translate(274 134) rotate(36)"><ellipse rx="25" ry="35"/><path d="M-5 -28 Q8 0 -3 28" fill="none" stroke="#220F07" stroke-width="3"/></g>
+    <g transform="translate(106 164) rotate(48)"><ellipse rx="20" ry="29"/><path d="M-4 -23 Q6 0 -2 23" fill="none" stroke="#220F07" stroke-width="2.5"/></g>
+  </g>
+</svg>

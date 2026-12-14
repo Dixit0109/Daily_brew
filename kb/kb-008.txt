@@ -1,0 +1,3 @@
+- id: kb-008
+  topic: products
+  text: Daily Brew also sells Whole Bean & Ground Coffee (250 g pouch, ₹399) roasted medium-dark for pour-over, French press, or home cold brew, and Classic Instant Coffee (100 g jar, ₹249).

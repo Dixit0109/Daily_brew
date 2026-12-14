@@ -1,0 +1,222 @@
+{% extends "base.html" %}
+
+{% block title %}Evaluation Analytics — Daily Brew{% endblock %}
+
+{% block content %}
+<section class="section analytics-section">
+  <div class="container">
+    <div class="analytics-header">
+      <div>
+        <h1>Brew Buddy Analytics Dashboard</h1>
+        <p class="muted">
+          Baseline (Full KB) vs. Optimized (BM25 Top-3 Retrieval) across 15 benchmark questions on <code>{{ summary.model }}</code>.
+        </p>
+      </div>
+      <div class="analytics-header__badges">
+        <span class="filter-pill">15 Eval Questions</span>
+        {% if summary.status == 'completed' %}
+        <span class="status-badge status-badge--done">Real Evaluation Saved</span>
+        {% else %}
+        <span class="status-badge status-badge--pending">Pending Evaluation</span>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if summary.status == 'pending' %}
+    <div class="notice-card analytics-notice">
+      <div>
+        <h2>Real API Evaluation Is Pending</h2>
+        <p class="muted">
+          No fabricated measurements are displayed. Configure <code>GEMINI_API_KEY</code> in <code>.env</code> and run:
+        </p>
+      </div>
+      <pre class="code-block">python evaluate.py</pre>
+    </div>
+    {% endif %}
+
+    <div class="analytics-kpi-row">
+      <div class="metric-card">
+        <div class="metric-card__head">
+          <span>AVG INPUT TOKENS (OPT)</span>
+          <span class="info-dot" title="Average prompt tokens sent per question with BM25 retrieval">i</span>
+        </div>
+        <strong class="metric-card__num">
+          {% if summary.optimized %}{{ summary.optimized.avg_input_tokens }}{% else %}Pending{% endif %}
+        </strong>
+        <span class="metric-card__sub">
+          Baseline: {% if summary.baseline %}{{ summary.baseline.avg_input_tokens }}{% else %}Pending{% endif %}
+        </span>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-card__head">
+          <span>EST. COST / 1K QUERIES</span>
+          <span class="info-dot" title="Estimated INR cost per 1,000 customer questions">i</span>
+        </div>
+        <strong class="metric-card__num">
+          {% if summary.optimized %}₹{{ summary.optimized.est_cost_per_1000_inr }}{% else %}Pending{% endif %}
+        </strong>
+        <span class="metric-card__sub">
+          Baseline: {% if summary.baseline %}₹{{ summary.baseline.est_cost_per_1000_inr }}{% else %}Pending{% endif %}
+        </span>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-card__head">
+          <span>INPUT TOKEN REDUCTION</span>
+          <span class="info-dot" title="Percentage decrease in input tokens from Baseline to BM25">i</span>
+        </div>
+        <strong class="metric-card__num metric-card__num--green">
+          {% if summary.token_reduction_pct is not none %}{{ summary.token_reduction_pct }}%{% else %}Pending{% endif %}
+        </strong>
+        <span class="metric-card__sub">
+          Cost drop: {% if summary.cost_reduction_pct is not none %}{{ summary.cost_reduction_pct }}%{% else %}Pending{% endif %}
+        </span>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-card__head">
+          <span>GOOD ANSWERS (OPT)</span>
+          <span class="info-dot" title="Human-scored answers matching eval/expected.md">i</span>
+        </div>
+        <strong class="metric-card__num">
+          {% if summary.optimized and summary.optimized.good_answers is not none %}
+            {{ summary.optimized.good_answers }} / 15
+          {% else %}
+            Pending
+          {% endif %}
+        </strong>
+        <span class="metric-card__sub">
+          Pricing: ${{ summary.pricing.input_per_1m_usd }} in / ${{ summary.pricing.output_per_1m_usd }} out
+        </span>
+      </div>
+    </div>
+
+    <div class="analytics-charts-grid">
+      <div class="chart-card">
+        <div class="chart-card__head">
+          <h3>Token Share (Baseline vs BM25)</h3>
+          <span class="info-dot" title="Visual comparison of average input tokens">i</span>
+        </div>
+        <div id="donut-chart-slot" class="chart-slot"></div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-card__head">
+          <h3>Version Comparison Bars</h3>
+          <span class="info-dot" title="Side-by-side metrics for Baseline and Optimized">i</span>
+        </div>
+        <div id="bar-chart-slot" class="chart-slot"></div>
+      </div>
+
+      <div class="chart-card chart-card--wide">
+        <div class="chart-card__head">
+          <h3>Per-Question Input Token Trend (Q1–Q15)</h3>
+          <span class="info-dot" title="Actual prompt tokens used for each of the 15 questions">i</span>
+        </div>
+        <div id="trend-chart-slot" class="chart-slot chart-slot--tall"></div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-card__head">
+        <h3>Official Comparison Summary Table</h3>
+        <span class="muted">1 USD = ₹{{ summary.pricing.usd_to_inr }}</span>
+      </div>
+      <div class="table-wrap">
+        <table class="eval-table">
+          <thead>
+            <tr>
+              <th>Version</th>
+              <th>Avg input tokens</th>
+              <th>Avg output tokens</th>
+              <th>Est. cost per 1,000 questions (₹)</th>
+              <th>Avg latency (s)</th>
+              <th>Good answers (out of 15)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Baseline (Full KB)</strong></td>
+              <td>{% if summary.baseline %}{{ summary.baseline.avg_input_tokens }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.baseline %}{{ summary.baseline.avg_output_tokens }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.baseline %}₹{{ summary.baseline.est_cost_per_1000_inr }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.baseline %}{{ summary.baseline.avg_latency_s }}{% else %}Pending{% endif %}</td>
+              <td>
+                {% if summary.baseline and summary.baseline.good_answers is not none %}
+                  {{ summary.baseline.good_answers }} / 15
+                {% else %}
+                  Pending
+                {% endif %}
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Optimized (BM25 Top-3)</strong></td>
+              <td>{% if summary.optimized %}{{ summary.optimized.avg_input_tokens }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.optimized %}{{ summary.optimized.avg_output_tokens }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.optimized %}₹{{ summary.optimized.est_cost_per_1000_inr }}{% else %}Pending{% endif %}</td>
+              <td>{% if summary.optimized %}{{ summary.optimized.avg_latency_s }}{% else %}Pending{% endif %}</td>
+              <td>
+                {% if summary.optimized and summary.optimized.good_answers is not none %}
+                  {{ summary.optimized.good_answers }} / 15
+                {% else %}
+                  Pending
+                {% endif %}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="info-card cost-formula-card">
+      <h3>Cost Formula &amp; Pricing Source</h3>
+      <p class="muted">
+        <code>Cost (INR) = ((input_tokens / 1,000,000) × ${{ summary.pricing.input_per_1m_usd }} + (output_tokens / 1,000,000) × ${{ summary.pricing.output_per_1m_usd }}) × {{ summary.pricing.usd_to_inr }}</code>
+      </p>
+      <p class="muted">
+        Source: Official Google Gemini API pricing (<a href="{{ summary.pricing.source }}" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/pricing</a>).
+      </p>
+    </div>
+
+    {% if rows %}
+    <div class="content-block">
+      <h2>Per-Question Output Breakdown</h2>
+      <div class="question-results-list">
+        {% for row in rows %}
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            <span><strong>Q{{ row.id }}.</strong> {{ row.question }}</span>
+            <span class="row-tokens">
+              In: {{ row.baseline.input_tokens }} → {{ row.optimized.input_tokens }}
+            </span>
+          </summary>
+          <div class="row-compare-grid">
+            <div class="compare-col">
+              <h4>Baseline ({{ row.baseline.input_tokens }} in / {{ row.baseline.output_tokens }} out · {{ row.baseline.latency_s }}s · {{ row.baseline_verdict }})</h4>
+              <p>{{ row.baseline.answer }}</p>
+            </div>
+            <div class="compare-col">
+              <h4>Optimized BM25 ({{ row.optimized.input_tokens }} in / {{ row.optimized.output_tokens }} out · {{ row.optimized.latency_s }}s · {{ row.optimized_verdict }})</h4>
+              <p>{{ row.optimized.answer }}</p>
+              {% if row.optimized.retrieved_kb_ids %}
+              <p class="muted"><strong>Retrieved KB:</strong> {{ row.optimized.retrieved_kb_ids | join(', ') }}</p>
+              {% endif %}
+            </div>
+          </div>
+        </details>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+
+  <script type="application/json" id="eval-chart-data">
+    {{ {"summary": summary, "rows": rows} | tojson }}
+  </script>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/evaluation.js') }}"></script>
+{% endblock %}

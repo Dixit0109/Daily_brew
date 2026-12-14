@@ -1,0 +1,86 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "pack_size": "200 ml × 6 pack",
+  "tagline": "Velvety roasted hazelnut aroma layered over 18-hour cold-steeped Arabica.",
+  "badge": "Customer Favourite",
+  "price": 590,
+  "mrp": 660,
+  "currency": "₹",
+  "caffeine_per_bottle": "150 mg per 200 ml bottle",
+  "image": "/static/images/hazelnut-cold-brew.svg",
+  "image_alt": "Daily Brew Hazelnut Cold Brew 200 ml 6-pack bottle illustration",
+  "tasting_profile": [
+    {"label": "Acidity", "score": 1},
+    {"label": "Body", "score": 4},
+    {"label": "Smoothness", "score": 5}
+  ],
+  "flavor_notes": [
+    {"name": "Roasted Hazelnut", "icon": "🌰"},
+    {"name": "Velvet Mocha", "icon": "☕"},
+    {"name": "Nutty Aroma", "icon": "✨"}
+  ],
+  "benefits": [
+    {
+      "title": "Natural Roasted Hazelnut Aroma",
+      "description": "Infused with natural hazelnut extract for a nutty, café-style finish without heavy syrups."
+    },
+    {
+      "title": "No Refined Sugar",
+      "description": "Clean energy with 150 mg natural caffeine per bottle and zero refined sugar or artificial creamers."
+    },
+    {
+      "title": "Balanced Black or With Milk",
+      "description": "Delicious chilled on its own over ice, or paired with almond milk for an effortless iced hazelnut latte."
+    }
+  ],
+  "ingredients": [
+    "Filtered RO Water",
+    "100% Single-Estate Chikmagalur Arabica Coffee (Slow-Steeped Extract)",
+    "Natural Roasted Hazelnut Flavour"
+  ],
+  "how_to_serve": [
+    "Refrigerate at 2–6°C and swirl gently before opening.",
+    "Serve chilled over 3–4 ice cubes for a refreshing nutty black cold brew.",
+    "For a creamy iced hazelnut latte, pour over ice and top with 60 ml cold milk or almond milk."
+  ],
+  "faqs": [
+    {
+      "question": "Is Hazelnut Cold Brew sweetened with sugar?",
+      "answer": "No—it has zero refined sugar. The hazelnut note comes from natural flavouring, not sugary syrups."
+    },
+    {
+      "question": "How many bottles are included in one pack?",
+      "answer": "Each pack includes six 200 ml ready-to-drink bottles (1,200 ml total)."
+    },
+    {
+      "question": "Can I warm up the Hazelnut Cold Brew?",
+      "answer": "We recommend enjoying it chilled. Do not heat the sealed glass/PET bottle directly."
+    },
+    {
+      "question": "How should I store unopened and opened bottles?",
+      "answer": "Keep refrigerated at 2–6°C at all times. Once opened, finish within 7 days."
+    }
+  ],
+  "reviews_disclaimer": "Sample customer reviews (fictional, created for product template demonstration).",
+  "reviews": [
+    {
+      "author": "Meera D.",
+      "city": "Delhi",
+      "rating": 5,
+      "comment": "Smells like a freshly pulled hazelnut coffee without all the syrup calories. My afternoon staple."
+    },
+    {
+      "author": "Kabir V.",
+      "city": "Hyderabad",
+      "rating": 5,
+      "comment": "Pairs brilliantly with cold almond milk over ice. Zero bitterness!"
+    },
+    {
+      "author": "Ananya R.",
+      "city": "Chennai",
+      "rating": 4,
+      "comment": "Subtle roasted hazelnut flavour that still lets the coffee shine through."
+    }
+  ]
+}

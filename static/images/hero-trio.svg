@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-label="Daily Brew Iced Cold Brew Trio">
+  <defs>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2C1810" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#2C1810" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#2C1810" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+    </linearGradient>
+    <!-- Left glass: Iced Caramel Cold Brew Latte -->
+    <linearGradient id="latteGrad" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#3B1E10"/>
+      <stop offset="28%" stop-color="#7D4927"/>
+      <stop offset="56%" stop-color="#DFC4A6"/>
+      <stop offset="100%" stop-color="#F7EFE4"/>
+    </linearGradient>
+    <!-- Center glass: Matcha Espresso Cold Brew Cream -->
+    <linearGradient id="matchaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D160B"/>
+      <stop offset="24%" stop-color="#6B4226"/>
+      <stop offset="52%" stop-color="#EDE8DF"/>
+      <stop offset="82%" stop-color="#6E8F5E"/>
+      <stop offset="100%" stop-color="#3E5C34"/>
+    </linearGradient>
+    <!-- Right glass: Iced Hazelnut Cold Brew -->
+    <linearGradient id="hazelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241108"/>
+      <stop offset="32%" stop-color="#5B3219"/>
+      <stop offset="68%" stop-color="#C88D55"/>
+      <stop offset="100%" stop-color="#F2DEC4"/>
+    </linearGradient>
+    <linearGradient id="iceCube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#E7D7C4" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft contact shadows -->
+  <ellipse cx="245" cy="405" rx="115" ry="22" fill="url(#floorShadow)"/>
+  <ellipse cx="450" cy="415" rx="135" ry="26" fill="url(#floorShadow)"/>
+  <ellipse cx="655" cy="405" rx="115" ry="22" fill="url(#floorShadow)"/>
+
+  <!-- LEFT TUMBLER (tilted -8deg) -->
+  <g transform="translate(245 255) rotate(-8)">
+    <path d="M-76 -125 L76 -125 L62 135 C61 146 52 154 40 154 L-40 154 C-52 154 -61 146 -62 135 Z" fill="url(#latteGrad)" stroke="#C9B7A2" stroke-width="2"/>
+    <!-- Cream swirls -->
+    <path d="M-66 -35 Q-20 -10 15 -42 T68 -20 L62 132 C60 144 50 150 40 150 L-40 150 C-52 150 -60 142 -61 132 Z" fill="#FBF5EC" opacity="0.72"/>
+    <path d="M-55 -60 C-30 -20 -40 40 -10 80 C15 110 -5 135 20 148" fill="none" stroke="#6E3B1D" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+    <path d="M25 -75 C40 -25 10 25 35 75" fill="none" stroke="#8C4F28" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+    <!-- Ice cubes -->
+    <rect x="-54" y="-116" width="44" height="42" rx="9" transform="rotate(-10 -32 -95)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.6"/>
+    <rect x="-6" y="-118" width="46" height="44" rx="9" transform="rotate(14 17 -96)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.6"/>
+    <rect x="26" y="-96" width="38" height="38" rx="8" transform="rotate(-6 45 -77)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.5"/>
+    <!-- Foam top -->
+    <ellipse cx="0" cy="-125" rx="76" ry="12" fill="#E8D8C6" opacity="0.88"/>
+    <ellipse cx="0" cy="-125" rx="70" ry="8" fill="#5B3219" opacity="0.6"/>
+    <!-- Glass shine -->
+    <path d="M-56 -110 L-46 135" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+    <path d="M-76 -125 L76 -125 L62 135 C61 146 52 154 40 154 L-40 154 C-52 154 -61 146 -62 135 Z" fill="url(#glassRim)" opacity="0.45"/>
+  </g>
+
+  <!-- RIGHT TUMBLER (tilted +8deg) -->
+  <g transform="translate(655 255) rotate(8)">
+    <path d="M-76 -125 L76 -125 L62 135 C61 146 52 154 40 154 L-40 154 C-52 154 -61 146 -62 135 Z" fill="url(#hazelGrad)" stroke="#C9B7A2" stroke-width="2"/>
+    <path d="M-64 -20 Q-10 15 30 -25 T65 10 L62 132 C60 144 50 150 40 150 L-40 150 C-52 150 -60 142 -61 132 Z" fill="#F5E1C8" opacity="0.62"/>
+    <path d="M-38 -70 C-22 -15 -42 35 -18 95 C-4 128 12 138 18 148" fill="none" stroke="#4D2611" stroke-width="11" stroke-linecap="round" opacity="0.62"/>
+    <path d="M22 -65 C38 -5 18 45 42 105" fill="none" stroke="#6E3A1E" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    <rect x="-52" y="-116" width="44" height="42" rx="9" transform="rotate(11 -30 -95)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.6"/>
+    <rect x="0" y="-118" width="46" height="44" rx="9" transform="rotate(-12 23 -96)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.6"/>
+    <ellipse cx="0" cy="-125" rx="76" ry="12" fill="#DFC6AA" opacity="0.9"/>
+    <ellipse cx="0" cy="-125" rx="70" ry="8" fill="#472310" opacity="0.68"/>
+    <path d="M-56 -110 L-46 135" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+    <path d="M-76 -125 L76 -125 L62 135 C61 146 52 154 40 154 L-40 154 C-52 154 -61 146 -62 135 Z" fill="url(#glassRim)" opacity="0.45"/>
+  </g>
+
+  <!-- CENTER HERO TUMBLER (upright, taller) -->
+  <g transform="translate(450 232)">
+    <path d="M-86 -146 L86 -146 L74 156 C73 170 61 180 46 180 L-46 180 C-61 180 -73 170 -74 156 Z" fill="url(#matchaGrad)" stroke="#C6B5A0" stroke-width="2.5"/>
+    <!-- Swirling milk & matcha cloud -->
+    <path d="M-78 -42 C-40 -55 -20 -10 10 -35 C42 -60 65 -25 78 -10 L74 148 C70 168 58 176 46 176 L-46 176 C-58 176 -70 168 -74 148 Z" fill="#F8F3EB" opacity="0.65"/>
+    <path d="M-76 62 C-30 35 20 85 75 55 L74 156 C72 170 60 178 46 178 L-46 178 C-60 178 -72 170 -74 156 Z" fill="#5D7D4E" opacity="0.72"/>
+    <path d="M-45 -95 C-25 -30 -55 25 -20 78" fill="none" stroke="#3B1E10" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+    <path d="M18 -105 C42 -40 5 18 36 68" fill="none" stroke="#532B17" stroke-width="10" stroke-linecap="round" opacity="0.58"/>
+    <!-- Ice cubes -->
+    <rect x="-64" y="-138" width="50" height="48" rx="10" transform="rotate(-12 -39 -114)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.7"/>
+    <rect x="-12" y="-140" width="52" height="50" rx="10" transform="rotate(9 14 -115)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.7"/>
+    <rect x="24" y="-122" width="44" height="44" rx="9" transform="rotate(-8 46 -100)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.6"/>
+    <rect x="-42" y="-92" width="44" height="42" rx="9" transform="rotate(15 -20 -71)" fill="url(#iceCube)" stroke="#FFF" stroke-opacity="0.45"/>
+    <!-- Espresso crest -->
+    <ellipse cx="0" cy="-146" rx="86" ry="13" fill="#EDE1D3" opacity="0.92"/>
+    <ellipse cx="0" cy="-146" rx="79" ry="9" fill="#3B1E10" opacity="0.78"/>
+    <!-- Glass specular -->
+    <path d="M-66 -125 L-56 155" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+    <path d="M58 -120 L50 150" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.24"/>
+    <path d="M-86 -146 L86 -146 L74 156 C73 170 61 180 46 180 L-46 180 C-61 180 -73 170 -74 156 Z" fill="url(#glassRim)" opacity="0.42"/>
+  </g>
+</svg>

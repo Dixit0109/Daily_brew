@@ -1,0 +1,85 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "pack_size": "200 ml × 6 pack",
+  "tagline": "18-hour slow-steeped Chikmagalur Arabica. Bold, silky, zero bitterness.",
+  "badge": "Bestseller",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "caffeine_per_bottle": "150 mg per 200 ml bottle",
+  "image": "/static/images/classic-cold-brew.svg",
+  "image_alt": "Daily Brew Classic Cold Brew 200 ml 6-pack bottle illustration",
+  "tasting_profile": [
+    {"label": "Acidity", "score": 2},
+    {"label": "Body", "score": 4},
+    {"label": "Smoothness", "score": 5}
+  ],
+  "flavor_notes": [
+    {"name": "Dark Cocoa", "icon": "🍫"},
+    {"name": "Toasted Caramel", "icon": "🍯"},
+    {"name": "Crisp Finish", "icon": "🧊"}
+  ],
+  "benefits": [
+    {
+      "title": "Zero Bitterness, Smooth Finish",
+      "description": "Cold-steeped for 18 hours in filtered water to extract deep cocoa and caramel notes without harsh acidity."
+    },
+    {
+      "title": "Zero Sugar & Zero Preservatives",
+      "description": "Just pure specialty-grade Arabica coffee and water—5 kcal per bottle with no artificial sweeteners."
+    },
+    {
+      "title": "Ready in 5 Seconds",
+      "description": "Pre-brewed to exact drinking strength. Chill, pop the cap, and pour straight over ice anytime."
+    }
+  ],
+  "ingredients": [
+    "Filtered RO Water",
+    "100% Single-Estate Chikmagalur Arabica Coffee (Slow-Steeped Extract)"
+  ],
+  "how_to_serve": [
+    "Chill the 200 ml bottle at 2–6°C before opening and shake gently.",
+    "Pour straight over a tall glass of ice for a crisp black cold brew.",
+    "Optional: add 50 ml cold milk, oat milk, or a splash of tonic water and orange peel."
+  ],
+  "faqs": [
+    {
+      "question": "How long does it stay fresh after opening?",
+      "answer": "Keep refrigerated at 2–6°C and finish within 7 days of opening. Unopened bottles last up to 90 days refrigerated."
+    },
+    {
+      "question": "Do I need to dilute Daily Brew Classic Cold Brew?",
+      "answer": "No—each 200 ml bottle is ready to drink straight from the fridge or over ice."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "Each 200 ml bottle contains approximately 150 mg of natural caffeine."
+    },
+    {
+      "question": "Does it contain added sugar or dairy?",
+      "answer": "No. Classic Cold Brew is 100% dairy-free, vegan, and contains zero added sugar."
+    }
+  ],
+  "reviews_disclaimer": "Sample customer reviews (fictional, created for product template demonstration).",
+  "reviews": [
+    {
+      "author": "Aarav M.",
+      "city": "Bengaluru",
+      "rating": 5,
+      "comment": "Finally a bottled cold brew that tastes freshly steeped instead of burnt. Keeps me going through morning standups."
+    },
+    {
+      "author": "Neha S.",
+      "city": "Mumbai",
+      "rating": 5,
+      "comment": "Love that there is zero sugar and no weird aftertaste. Great over ice with a splash of oat milk."
+    },
+    {
+      "author": "Rohan K.",
+      "city": "Pune",
+      "rating": 4,
+      "comment": "Super convenient 6-pack for busy workdays. Fits right into the fridge door."
+    }
+  ]
+}

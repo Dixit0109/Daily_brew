@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Brew Buddy AI — Daily Brew{% endblock %}
+{% block body_class %}page-brew-buddy{% endblock %}
+
+{% block content %}
+<section class="brewmood-stage">
+  <div class="container brewmood-grid">
+    <div class="brewmood-copy">
+      <span class="ai-glow-pill">☕ POWERED BY AI · {{ model_name }}</span>
+
+      <h1 class="brewmood-title">
+        Brew<span>Buddy</span>
+      </h1>
+      <p class="brewmood-lead">
+        Instant answers grounded strictly in Daily Brew's verified knowledge base — English &amp; Hinglish supported.
+      </p>
+
+      <div class="brewmood-stats">
+        <div class="brewmood-stat">
+          <strong>17</strong>
+          <span>KB ENTRIES</span>
+        </div>
+        <div class="brewmood-stat">
+          <strong>Top-3</strong>
+          <span>BM25 RETRIEVAL</span>
+        </div>
+        <div class="brewmood-stat">
+          <strong>EN / HI</strong>
+          <span>BILINGUAL</span>
+        </div>
+      </div>
+
+      <div class="brewmood-cta-row">
+        <button type="button" class="btn btn--amber-glow" id="focus-chat-btn">Ask My Question ↓</button>
+        <a href="{{ url_for('evaluation_dashboard') }}" class="brewmood-link">See benchmark metrics →</a>
+      </div>
+
+      <div class="suggested-wrap suggested-wrap--dark" aria-label="Suggested customer questions">
+        <span class="suggested-label suggested-label--light">Try a customer question:</span>
+        <div class="suggested-chips" id="suggested-chips">
+          {% for q in suggested_questions %}
+          <button type="button" class="chip-btn chip-btn--dark" data-question="{{ q }}">{{ q }}</button>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="phone-mockup-wrap">
+      <div class="phone-frame">
+        <div class="phone-status-bar">
+          <span>9:41</span>
+          <span class="phone-notch" aria-hidden="true"></span>
+          <span>5G ▮▮▮</span>
+        </div>
+
+        <div class="phone-chat-header">
+          <div class="phone-avatar" aria-hidden="true">☕</div>
+          <div>
+            <strong>Brew Buddy AI</strong>
+            <span class="online-status">● Online · BM25 Optimized</span>
+          </div>
+        </div>
+
+        <div class="chat-messages phone-chat-messages" id="chat-messages" aria-live="polite">
+          <div class="msg msg--bot">
+            <div class="msg__bubble">
+              Hi! I'm <strong>Brew Buddy</strong>. Ask me about cold brew storage, brewing ratios, caffeine, offers, or order status.
+            </div>
+            <div class="msg__meta">KB-grounded · No medical advice · Safe handover</div>
+          </div>
+        </div>
+
+        <div class="chat-error" id="chat-error" hidden role="alert"></div>
+
+        <form class="chat-form phone-chat-form" id="chat-form">
+          <label for="chat-input" class="sr-only">Ask Brew Buddy a question</label>
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input phone-chat-input"
+            placeholder="Type a message..."
+            autocomplete="off"
+            maxlength="1000"
+            required
+          >
+          <button type="submit" class="phone-send-btn" id="chat-submit" aria-label="Send message">
+            ➤
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/brew_buddy.js') }}"></script>
+{% endblock %}

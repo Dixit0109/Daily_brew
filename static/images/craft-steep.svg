@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="18-Hour Slow Steep Cold Brew Extraction">
+  <defs>
+    <linearGradient id="bgSteep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8D8C2"/>
+      <stop offset="100%" stop-color="#D2BEA3"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="18" fill="url(#bgSteep)"/>
+  <!-- Carafe -->
+  <path d="M135 52 L225 52 L246 165 C248 180 235 190 220 190 L140 190 C125 190 112 180 114 165 Z" fill="#FFFDF9" fill-opacity="0.72" stroke="#6E5241" stroke-width="2.5"/>
+  <path d="M122 108 L238 108 L246 165 C248 180 235 190 220 190 L140 190 C125 190 112 180 114 165 Z" fill="#3B1D0F"/>
+  <!-- Filter cone -->
+  <path d="M125 32 L235 32 L198 84 L162 84 Z" fill="#4F6F52"/>
+  <!-- Falling cold brew drops -->
+  <circle cx="180" cy="95" r="4.5" fill="#3B1D0F"/>
+  <rect x="178" y="84" width="4" height="10" fill="#3B1D0F"/>
+</svg>

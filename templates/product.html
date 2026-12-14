@@ -1,0 +1,167 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} — Daily Brew{% endblock %}
+
+{% block content %}
+<section class="section product-editorial">
+  <div class="container">
+    <div class="product-topbar">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ url_for('home') }}">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Products</span>
+        <span aria-hidden="true">/</span>
+        <strong>{{ product.name }}</strong>
+      </nav>
+
+      <div class="product-switcher" role="navigation" aria-label="Switch product">
+        {% for item in all_products %}
+        <a
+          href="{{ url_for('product_detail', slug=item.slug) }}"
+          class="switcher-pill {% if item.slug == product.slug %}is-active{% endif %}"
+        >
+          {{ item.name }}
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="editorial-product-grid">
+      <div class="editorial-product-stage">
+        <span class="stage-badge">{{ product.badge }}</span>
+        <img src="{{ product.image }}" alt="{{ product.image_alt }}" class="editorial-product-stage__img">
+      </div>
+
+      <div class="editorial-product-spec">
+        <span class="spec-pack">{{ product.pack_size }} · {{ product.caffeine_per_bottle }}</span>
+        <h1 class="spec-title">{{ product.name }}</h1>
+        <p class="spec-tagline">{{ product.tagline }}</p>
+
+        {% if product.tasting_profile %}
+        <div class="tasting-meters">
+          {% for metric in product.tasting_profile %}
+          <div class="meter-item">
+            <span class="meter-item__label">{{ metric.label }}</span>
+            <div class="meter-dots" aria-label="{{ metric.label }} {{ metric.score }} out of 5">
+              {% for dot in range(1, 6) %}
+              <span class="dot {% if dot <= metric.score %}is-filled{% endif %}"></span>
+              {% endfor %}
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {% if product.flavor_notes %}
+        <div class="flavor-notes-block">
+          <span class="flavor-notes-block__title">FLAVOUR NOTES</span>
+          <div class="flavor-notes-row">
+            {% for note in product.flavor_notes %}
+            <div class="flavor-note-chip">
+              <span class="flavor-note-chip__circle" aria-hidden="true">{{ note.icon }}</span>
+              <span class="flavor-note-chip__name">{{ note.name }}</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+
+        <div class="editorial-price-bar">
+          <div class="editorial-price-bar__prices">
+            <span class="editorial-price">{{ product.currency }}{{ product.price }}</span>
+            <span class="editorial-mrp">MRP {{ product.currency }}{{ product.mrp }}</span>
+            {% if product.mrp > product.price %}
+            <span class="price-box__save">
+              Save {{ product.currency }}{{ product.mrp - product.price }}
+              ({{ (((product.mrp - product.price) / product.mrp) * 100) | round(0) | int }}% off)
+            </span>
+            {% endif %}
+          </div>
+
+          <a
+            href="{{ url_for('brew_buddy') }}?q={{ ('Tell me about ' ~ product.name) | urlencode }}"
+            class="btn btn--primary btn--full editorial-cta"
+          >
+            Ask Brew Buddy About This Brew · {{ product.currency }}{{ product.price }} ↗
+          </a>
+        </div>
+
+        <div class="product-mini-meta">
+          <span>❄️ Keep refrigerated 2–6°C</span>
+          <span>🚚 Ships in 1–2 business days</span>
+          <span>🌱 100% Chikmagalur Arabica</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>3 Reasons Customers Love It</h2>
+      <div class="benefits-grid">
+        {% for benefit in product.benefits %}
+        <article class="info-card">
+          <span class="info-card__index">0{{ loop.index }}</span>
+          <h3>{{ benefit.title }}</h3>
+          <p class="muted">{{ benefit.description }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="two-col-grid content-block">
+      <section class="info-card">
+        <h2>Ingredients</h2>
+        <ul class="clean-list">
+          {% for ingredient in product.ingredients %}
+          <li>{{ ingredient }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="info-card">
+        <h2>How to Serve</h2>
+        <ol class="numbered-list">
+          {% for step in product.how_to_serve %}
+          <li>{{ step }}</li>
+          {% endfor %}
+        </ol>
+      </section>
+    </div>
+
+    <section class="content-block">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        {% for faq in product.faqs %}
+        <details class="faq-item" {% if loop.first %}open{% endif %}>
+          <summary class="faq-item__q">{{ faq.question }}</summary>
+          <p class="faq-item__a">{{ faq.answer }}</p>
+        </details>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="content-block">
+      <div class="reviews-header">
+        <h2>Customer Reviews</h2>
+        <span class="fictional-badge" role="note">{{ product.reviews_disclaimer }}</span>
+      </div>
+      <div class="reviews-grid">
+        {% for review in product.reviews %}
+        <article class="review-card review-card--editorial">
+          <div class="review-card__stars" aria-label="{{ review.rating }} out of 5 stars">
+            {% for _ in range(review.rating) %}★{% endfor %}{% for _ in range(5 - review.rating) %}☆{% endfor %}
+          </div>
+          <p class="review-card__text">"{{ review.comment }}"</p>
+          <div class="review-card__author-row">
+            <span class="avatar-dot">{{ review.author[0] }}</span>
+            <div>
+              <strong>{{ review.author }}</strong>
+              <span class="muted"> · {{ review.city }}</span>
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}

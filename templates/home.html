@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+
+{% block title %}Daily Brew — Fresh Brews, Better Moments{% endblock %}
+
+{% block content %}
+<!-- 1. Cream Editorial Hero (Image 1 top) -->
+<section class="editorial-hero">
+  <div class="container editorial-hero__inner">
+    <h1 class="editorial-hero__title">
+      Fresh Brews,<br>Better Moments
+    </h1>
+    <p class="editorial-hero__sub">
+      18-hour slow-steeped Chikmagalur Arabica cold brew. Smooth, low-acid, and ready straight from your fridge.
+    </p>
+    <div class="editorial-hero__stage">
+      <img
+        src="{{ url_for('static', filename='images/hero-trio.svg') }}"
+        alt="Three iced Daily Brew cold brew tumblers"
+        class="editorial-hero__img"
+      >
+    </div>
+  </div>
+</section>
+
+<!-- 2. Dark Espresso Interactive Cold Brew Band (Image 1 middle) -->
+<section class="roast-showcase" id="roast-showcase">
+  <div class="container">
+    <div class="roast-showcase__top">
+      <div class="roast-showcase__intro">
+        <span class="roast-eyebrow" id="showcase-pack">{{ products[0].pack_size }} · {{ products[0].currency }}{{ products[0].price }}</span>
+        <h2 class="roast-showcase__title" id="showcase-title">{{ products[0].name }}</h2>
+        <p class="roast-showcase__desc" id="showcase-desc">{{ products[0].tagline }}</p>
+        <a href="{{ url_for('product_detail', slug=products[0].slug) }}" class="btn btn--amber" id="showcase-link">
+          Taste Now <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="roast-showcase__controls" aria-label="Switch featured cold brew">
+        <button type="button" class="roast-arrow" id="showcase-prev" aria-label="Previous cold brew">←</button>
+        <button type="button" class="roast-next" id="showcase-next">Next →</button>
+      </div>
+    </div>
+
+    <div class="roast-showcase__body">
+      <div class="roast-showcase__visual">
+        <img
+          src="{{ url_for('static', filename='images/iced-cold-brew-glass.svg') }}"
+          alt="Tall glass of iced Daily Brew cold brew"
+          id="showcase-img"
+        >
+      </div>
+
+      <ul class="roast-bullets" id="showcase-bullets">
+        {% for benefit in products[0].benefits %}
+        <li><span aria-hidden="true">→</span> {{ benefit.title }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <script type="application/json" id="showcase-data">
+    {{ products | tojson }}
+  </script>
+</section>
+
+<!-- 3. Behind the Brew Editorial Craft Grid (Image 1 middle-lower) -->
+<section class="section craft-section">
+  <div class="container">
+    <div class="section-head-split">
+      <h2>Behind the Brew</h2>
+      <p class="muted">Single-estate Arabica, cold-filtered water, and 18 hours of patient steeping—never rushed with heat.</p>
+    </div>
+
+    <div class="craft-mosaic">
+      <article class="craft-tile">
+        <img src="{{ url_for('static', filename='images/craft-beans.svg') }}" alt="Roasted Chikmagalur Arabica beans" loading="lazy">
+        <div class="craft-tile__cap">
+          <strong>Single-Estate Arabica</strong>
+          <span>Medium-dark Chikmagalur roast</span>
+        </div>
+      </article>
+      <article class="craft-tile">
+        <img src="{{ url_for('static', filename='images/craft-steep.svg') }}" alt="18-hour cold steep carafe" loading="lazy">
+        <div class="craft-tile__cap">
+          <strong>18-Hour Cold Steep</strong>
+          <span>Lower harsh acidity</span>
+        </div>
+      </article>
+      <article class="craft-tile">
+        <img src="{{ url_for('static', filename='images/craft-pour.svg') }}" alt="Chilled cold brew poured over ice" loading="lazy">
+        <div class="craft-tile__cap">
+          <strong>Ready in 5 Seconds</strong>
+          <span>Pour straight over ice or milk</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="product-cards-grid">
+      {% for item in products %}
+      <article class="catalog-card">
+        <div class="catalog-card__img-wrap">
+          <img src="{{ item.image }}" alt="{{ item.image_alt }}" loading="lazy">
+        </div>
+        <div class="catalog-card__body">
+          <span class="pill">{{ item.badge }}</span>
+          <h3>{{ item.name }}</h3>
+          <p class="catalog-card__pack">{{ item.pack_size }} · {{ item.caffeine_per_bottle }}</p>
+          <p class="muted">{{ item.tagline }}</p>
+          <div class="price-row">
+            <span class="price">{{ item.currency }}{{ item.price }}</span>
+            <span class="mrp">{{ item.currency }}{{ item.mrp }}</span>
+          </div>
+          <a class="btn btn--primary btn--full" href="{{ url_for('product_detail', slug=item.slug) }}">
+            Explore {{ item.name.replace('Daily Brew ', '') }} ↗
+          </a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 4. Diagonal Coffee Marquee Strip (Image 1 ribbon) -->
+<div class="brew-marquee-wrap" aria-hidden="true">
+  <div class="brew-marquee brew-marquee--back">
+    <span>Brewed Fresh, Waiting for You ☕ 18-Hour Slow Steep ☕ Zero Refined Sugar ☕ Chilled 2–6°C ☕ Brewed Fresh, Waiting for You ☕ 18-Hour Slow Steep ☕</span>
+  </div>
+  <div class="brew-marquee brew-marquee--front">
+    <span>Brewed Fresh, Waiting for You ☕ 100% Chikmagalur Arabica ☕ Daily Brew Cold Brew ☕ Brewed Fresh, Waiting for You ☕ 100% Chikmagalur Arabica ☕</span>
+  </div>
+</div>
+
+<!-- 5. Happiness in Every Cup (Reviews Strip) -->
+<section class="section">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <h2>Happiness in Every Cup</h2>
+      </div>
+      <span class="fictional-badge" role="note">{{ products[0].reviews_disclaimer }}</span>
+    </div>
+
+    <div class="reviews-grid">
+      {% for review in products[0].reviews %}
+      <article class="review-card review-card--editorial">
+        <div class="review-card__stars" aria-label="{{ review.rating }} out of 5 stars">
+          {% for _ in range(review.rating) %}★{% endfor %}
+        </div>
+        <p class="review-card__text">"{{ review.comment }}"</p>
+        <div class="review-card__author-row">
+          <span class="avatar-dot">{{ review.author[0] }}</span>
+          <div>
+            <strong>{{ review.author }}</strong>
+            <span class="muted"> · {{ review.city }}</span>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 6. Pre-Footer Quick Brew Buddy Prompt Strip (Image 1 bottom strip) -->
+<section class="section prefooter-strip">
+  <div class="container prefooter-strip__inner">
+    <div>
+      <h2>Let's Brew Something Great Together.</h2>
+      <p class="muted">Ask Brew Buddy about ratios, storage, caffeine, or your order—in English or Hinglish.</p>
+    </div>
+    <form class="prefooter-form" action="{{ url_for('brew_buddy') }}" method="get">
+      <label for="home-ask-input" class="sr-only">Ask Brew Buddy</label>
+      <input
+        type="text"
+        id="home-ask-input"
+        name="q"
+        placeholder="Ask: Cold brew kitne din chalega?"
+      >
+      <button type="submit" class="btn btn--amber">Ask Buddy ↗</button>
+    </form>
+  </div>
+</section>
+{% endblock %}
