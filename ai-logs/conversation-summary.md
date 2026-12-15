@@ -31,7 +31,7 @@ Chronological summary of human prompts and verified engineering outcomes from th
   - Added custom studio SVG illustrations in `static/images/` (`hero-trio.svg`, `iced-cold-brew-glass.svg`, `craft-beans.svg`, `craft-steep.svg`, `craft-pour.svg`, plus upgraded bottle SVGs) after the image-generation subagent hit backend `500`/`403` errors.
   - Re-verified `13/13` unit tests and HTTP `200` responses across all templates and assets.
 
-### 5. Sharing & GitHub Setup (`"i want send this to my friend how ??"` → `"put the project in my repo"`)
+### 5. Sharing & GitHub Setup ("put the project in my repo"`)
 - **User Prompt:** Shared screenshot of private GitHub repository `https://github.com/Dixit0109/Daily_brew` and asked to push the project.
 - **Outcome & Evidence:**
   - Installed Git `2.56.1.2`, initialized local repo on `main`, committed 57 files (`f7ace64`), completed GitHub device-code OAuth (`0DFD-F107`), merged initial commit cleanly, and pushed (`cf6037e`).
