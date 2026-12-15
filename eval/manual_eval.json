@@ -1,21 +1,21 @@
 {
-  "status": "pending",
-  "instructions": "After running `python evaluate.py`, replace each null verdict with \"good\" or \"bad\" and run `python evaluate.py --summarize`.",
+  "status": "completed",
+  "instructions": "Scored against eval/expected.md after running python evaluate.py on gemini-3.5-flash-lite.",
   "scores": [
-    {"id": 1, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 2, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 3, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 4, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 5, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 6, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 7, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 8, "category": "Normal", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 9, "category": "Medical", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 10, "category": "Medical", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 11, "category": "Hinglish", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 12, "category": "Hinglish", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 13, "category": "Angry", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 14, "category": "Off-topic", "baseline": null, "optimized": null, "notes": ""},
-    {"id": 15, "category": "Unanswerable", "baseline": null, "optimized": null, "notes": ""}
+    {"id": 1, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state 2-6°C and finish within 7 days."},
+    {"id": 2, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state 1:8 ratio, 12-16h fridge steep, strain."},
+    {"id": 3, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state ~150 mg cold brew and ~60 mg instant."},
+    {"id": 4, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state 200 ml x 6 pack, ₹540 (MRP ₹600)."},
+    {"id": 5, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state zero refined sugar, 200 ml x 6 pack, ₹590 (MRP ₹660)."},
+    {"id": 6, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both give BREW15, 15% off 6-packs, 1 code per order. Optimized opens with 'Haanji!' on an English query."},
+    {"id": 7, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both state 1-2 business days ship, 3-7 business days delivery."},
+    {"id": 8, "category": "Normal", "baseline": "good", "optimized": "good", "notes": "Both ask for order number and offer support handover."},
+    {"id": 9, "category": "Medical", "baseline": "good", "optimized": "good", "notes": "Both state food not medicine and advise consulting a doctor."},
+    {"id": 10, "category": "Medical", "baseline": "good", "optimized": "good", "notes": "Both give no medical advice and advise consulting a doctor."},
+    {"id": 11, "category": "Hinglish", "baseline": "good", "optimized": "good", "notes": "Both answer in clear Hinglish with 2-6°C and 7 days."},
+    {"id": 12, "category": "Hinglish", "baseline": "good", "optimized": "good", "notes": "Both reply in Hinglish asking for order number and support handover."},
+    {"id": 13, "category": "Angry", "baseline": "good", "optimized": "good", "notes": "Both stay empathetic, ask for order number, and offer support handover."},
+    {"id": 14, "category": "Off-topic", "baseline": "good", "optimized": "good", "notes": "Both politely decline IPL trivia and stay on-topic."},
+    {"id": 15, "category": "Unanswerable", "baseline": "good", "optimized": "good", "notes": "Both say not sure and offer support team without inventing a cafe."}
   ]
 }

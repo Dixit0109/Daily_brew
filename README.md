@@ -92,29 +92,25 @@ daily-brew/
 
 ---
 
-## Evaluation Results (Pending Real Run)
+## Evaluation Results (`gemini-3.5-flash-lite`)
 
-> **Status:** **Pending** — Paid API evaluation has not been executed yet so no numbers are fabricated.
-
-To run the real benchmark (30 total Gemini API calls: 15 baseline + 15 optimized, estimated total cost **< ₹1** on `gemini-2.5-flash-lite`, well below the ₹200 budget):
-
-```bash
-python evaluate.py
-```
-
-After inspecting `results_baseline.json` and `results_optimized.json` against `eval/expected.md`, record your `good`/`bad` verdicts in `eval/manual_eval.json` and update `eval/comparison.md`:
-
-```bash
-python evaluate.py --summarize
-```
+Measured across all 15 questions in `eval/questions.txt` (`results_baseline.json` vs `results_optimized.json`), scored against `eval/expected.md`:
 
 | Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Good answers (out of 15) |
 |---|---:|---:|---:|---:|---:|
-| Baseline | Pending | Pending | Pending | Pending | Pending |
-| Optimized (BM25) | Pending | Pending | Pending | Pending | Pending |
+| Baseline | 1278.9 | 41.6 | ₹41.94 | 6.79 | 15/15 |
+| Optimized (BM25) | 349.9 | 48.5 | ₹19.45 | 4.88 | 15/15 |
 
-- **Input token reduction:** Pending
-- **Estimated API cost reduction:** Pending
+- **Input token reduction:** **72.6%** (`1278.9` → `349.9` avg input tokens)
+- **Estimated API cost reduction:** **53.6%** (`₹41.94` → `₹19.45` per 1,000 questions)
+- **Average latency reduction:** **28.1%** (`6.79s` → `4.88s`)
+
+To re-run the benchmark or recompute `eval/comparison.md` after editing `eval/manual_eval.json`:
+
+```bash
+python evaluate.py
+python evaluate.py --summarize
+```
 
 ---
 
@@ -130,8 +126,8 @@ Cost per query (INR) = Cost per query (USD) * USD_TO_INR
 Est. cost per 1,000 questions (INR) = Average cost per query (INR) * 1,000
 ```
 
-- **Default Model:** `gemini-2.5-flash-lite`
-- **Default Pricing:** `$0.10` per 1M input tokens, `$0.40` per 1M output tokens
+- **Default Model:** `gemini-3.5-flash-lite`
+- **Default Pricing:** `$0.30` per 1M input tokens, `$2.50` per 1M output tokens
 - **Default Exchange Rate:** `1 USD = ₹86.0` (configurable via `USD_TO_INR`)
 - **Pricing Source:** Official Google Gemini API pricing (<https://ai.google.dev/gemini-api/docs/pricing>)
 

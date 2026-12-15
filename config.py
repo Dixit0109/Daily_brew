@@ -21,11 +21,11 @@ RESULTS_BASELINE_FILE = BASE_DIR / "results_baseline.json"
 RESULTS_OPTIMIZED_FILE = BASE_DIR / "results_optimized.json"
 
 # LLM & Retrieval settings
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 TOP_K_KB = int(os.getenv("TOP_K_KB", "3"))
 
-# Pricing settings (Gemini 2.5 Flash-Lite official pricing: $0.10/1M input, $0.40/1M output)
+# Pricing settings (Gemini 3.5 Flash-Lite official pricing: $0.30/1M input, $2.50/1M output)
 # Source: https://ai.google.dev/gemini-api/docs/pricing
-INPUT_PRICE_PER_1M_USD = float(os.getenv("INPUT_PRICE_PER_1M_USD", "0.10"))
-OUTPUT_PRICE_PER_1M_USD = float(os.getenv("OUTPUT_PRICE_PER_1M_USD", "0.40"))
+INPUT_PRICE_PER_1M_USD = float(os.getenv("INPUT_PRICE_PER_1M_USD", "0.30"))
+OUTPUT_PRICE_PER_1M_USD = float(os.getenv("OUTPUT_PRICE_PER_1M_USD", "2.50"))
 USD_TO_INR = float(os.getenv("USD_TO_INR", "86.0"))

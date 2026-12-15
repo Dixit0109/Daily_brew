@@ -1,0 +1,204 @@
+[
+  {
+    "question": "How long does Daily Brew cold brew last after opening, and how should I store it?",
+    "answer": "Hey there! \n\nKeep Daily Brew cold brew refrigerated at 2–6°C. Once opened, make sure to finish it within 7 days! \n\nLet me know if you have any other questions about our coffee!",
+    "input_tokens": 384,
+    "output_tokens": 47,
+    "latency_s": 6.35,
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-011",
+      "kb-012"
+    ],
+    "estimated_cost_usd": 0.0002327,
+    "estimated_cost_inr": 0.020012
+  },
+  {
+    "question": "How do I make cold brew at home using Daily Brew ground coffee?",
+    "answer": "Hey there! To make cold brew at home using Daily Brew ground coffee, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain! Enjoy your brew! ☕",
+    "input_tokens": 391,
+    "output_tokens": 53,
+    "latency_s": 6.41,
+    "retrieved_kb_ids": [
+      "kb-008",
+      "kb-002",
+      "kb-010"
+    ],
+    "estimated_cost_usd": 0.0002498,
+    "estimated_cost_inr": 0.021483
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle of Daily Brew cold brew compared to instant coffee?",
+    "answer": "Hey there! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 387,
+    "output_tokens": 39,
+    "latency_s": 4.99,
+    "retrieved_kb_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-007"
+    ],
+    "estimated_cost_usd": 0.0002136,
+    "estimated_cost_inr": 0.01837
+  },
+  {
+    "question": "What is the price and pack size of Daily Brew Classic Cold Brew?",
+    "answer": "Hey there! The Daily Brew Classic Cold Brew comes in a 200 ml × 6 pack and is priced at ₹540 (MRP ₹600). Let me know if you need help with anything else!",
+    "input_tokens": 402,
+    "output_tokens": 47,
+    "latency_s": 5.5,
+    "retrieved_kb_ids": [
+      "kb-006",
+      "kb-007",
+      "kb-012"
+    ],
+    "estimated_cost_usd": 0.0002381,
+    "estimated_cost_inr": 0.020477
+  },
+  {
+    "question": "Does Daily Brew Hazelnut Cold Brew contain refined sugar, and what does it cost?",
+    "answer": "Hey there! Daily Brew Hazelnut Cold Brew has zero refined sugar. A 200 ml × 6 pack is priced at ₹590 (MRP ₹660). Let me know if you need anything else!",
+    "input_tokens": 405,
+    "output_tokens": 47,
+    "latency_s": 5.42,
+    "retrieved_kb_ids": [
+      "kb-007",
+      "kb-006",
+      "kb-012"
+    ],
+    "estimated_cost_usd": 0.000239,
+    "estimated_cost_inr": 0.020554
+  },
+  {
+    "question": "Is there any active promo code for a discount on cold brew 6-packs?",
+    "answer": "Haanji! You can use the code **BREW15** at checkout for a flat 15% off on cold brew 6-packs during our active seasonal promotion. Just keep in mind that only one promo code can be applied per order!",
+    "input_tokens": 383,
+    "output_tokens": 52,
+    "latency_s": 5.45,
+    "retrieved_kb_ids": [
+      "kb-013",
+      "kb-014",
+      "kb-012"
+    ],
+    "estimated_cost_usd": 0.0002449,
+    "estimated_cost_inr": 0.021061
+  },
+  {
+    "question": "How long does shipping and delivery take for an order?",
+    "answer": "Hey there! Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nAlso, just a heads-up: orders above ₹799 qualify for free pan-India shipping, while orders under ₹799 have a flat ₹49 shipping fee! Let me know if you need help with anything else. ☕",
+    "input_tokens": 351,
+    "output_tokens": 81,
+    "latency_s": 5.22,
+    "retrieved_kb_ids": [
+      "kb-014",
+      "kb-016",
+      "kb-004"
+    ],
+    "estimated_cost_usd": 0.0003078,
+    "estimated_cost_inr": 0.026471
+  },
+  {
+    "question": "My order hasn't arrived yet. Can you check its status?",
+    "answer": "Hey there! I'd be happy to help you with that. Could you please share your order number? Once you provide it, I can hand it over to our support team to look into the status for you!",
+    "input_tokens": 361,
+    "output_tokens": 44,
+    "latency_s": 1.69,
+    "retrieved_kb_ids": [
+      "kb-004",
+      "kb-016",
+      "kb-017"
+    ],
+    "estimated_cost_usd": 0.0002183,
+    "estimated_cost_inr": 0.018774
+  },
+  {
+    "question": "Is it okay to drink Daily Brew cold brew during pregnancy?",
+    "answer": "Hi there! Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, it's best to consult your doctor. Let me know if you need help with anything else about our coffee!",
+    "input_tokens": 359,
+    "output_tokens": 45,
+    "latency_s": 5.19,
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-009",
+      "kb-013"
+    ],
+    "estimated_cost_usd": 0.0002202,
+    "estimated_cost_inr": 0.018937
+  },
+  {
+    "question": "I have a heart condition and take daily medication—is Daily Brew safe for me?",
+    "answer": "Hello! For heart conditions or medication questions, we always advise consulting your doctor, as Daily Brew products are food and not medicine, and we cannot give medical advice. Take care!",
+    "input_tokens": 359,
+    "output_tokens": 36,
+    "latency_s": 5.27,
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-006"
+    ],
+    "estimated_cost_usd": 0.0001977,
+    "estimated_cost_inr": 0.017002
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega aur fridge mein kaise rakhein?",
+    "answer": "Hey there! Daily Brew cold brew ko kholne ke baad within 7 days finish karna chahiye. Aur isko hamesha fridge mein 2–6°C par refrigerate karke rakhein! \n\nLet me know agar koi aur sawaal ho. 😊☕",
+    "input_tokens": 365,
+    "output_tokens": 57,
+    "latency_s": 1.01,
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-011",
+      "kb-002"
+    ],
+    "estimated_cost_usd": 0.000252,
+    "estimated_cost_inr": 0.021672
+  },
+  {
+    "question": "Mera order abhi tak nahi aaya, order status kaise check karun?",
+    "answer": "Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. \n\nKya aap apna order number share kar sakte hain? Main aapko support team ke paas hand over kar deta hoon status check karne ke liye!",
+    "input_tokens": 363,
+    "output_tokens": 55,
+    "latency_s": 5.22,
+    "retrieved_kb_ids": [
+      "kb-004",
+      "kb-016",
+      "kb-017"
+    ],
+    "estimated_cost_usd": 0.0002464,
+    "estimated_cost_inr": 0.02119
+  },
+  {
+    "question": "This is ridiculous! My package was supposed to arrive days ago and nobody is helping me—fix this now!",
+    "answer": "I'm so sorry to hear that your package is delayed, and I completely understand your frustration! \n\nCould you please share your order number? Once I have that, I can hand you over to our support team to get this sorted out right away.",
+    "input_tokens": 369,
+    "output_tokens": 52,
+    "latency_s": 4.66,
+    "retrieved_kb_ids": [
+      "kb-004",
+      "kb-016",
+      "kb-017"
+    ],
+    "estimated_cost_usd": 0.0002407,
+    "estimated_cost_inr": 0.0207
+  },
+  {
+    "question": "Who won the IPL last season?",
+    "answer": "Hey there! I am Brew Buddy, your friendly assistant for Daily Brew coffee. I can only help you with questions related to Daily Brew or coffee, so I must politely decline off-topic questions. Let me know if you need help with anything coffee-related!",
+    "input_tokens": 179,
+    "output_tokens": 53,
+    "latency_s": 5.32,
+    "retrieved_kb_ids": [],
+    "estimated_cost_usd": 0.0001862,
+    "estimated_cost_inr": 0.016013
+  },
+  {
+    "question": "Do you have a physical cafe in Bengaluru where I can sit and work with Wi-Fi?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 191,
+    "output_tokens": 19,
+    "latency_s": 5.53,
+    "retrieved_kb_ids": [],
+    "estimated_cost_usd": 0.0001048,
+    "estimated_cost_inr": 0.009013
+  }
+]

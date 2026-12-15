@@ -1,6 +1,7 @@
 """Shared Gemini API client and token cost utilities for Daily Brew."""
 
 import os
+import time
 from typing import Optional, Tuple
 
 from google import genai
@@ -33,19 +34,37 @@ def call_gemini(
     selected_model = model or config.GEMINI_MODEL
 
     client = genai.Client(api_key=api_key)
-    response = client.models.generate_content(
-        model=selected_model,
-        contents=user,
-        config=types.GenerateContentConfig(
-            system_instruction=system,
-            temperature=0.2,
-        ),
-    )
+    last_exc = None
+    response = None
+    for attempt in range(4):
+        try:
+            response = client.models.generate_content(
+                model=selected_model,
+                contents=user,
+                config=types.GenerateContentConfig(
+                    system_instruction=system,
+                    temperature=0.2,
+                ),
+            )
+            break
+        except Exception as exc:  # noqa: BLE001
+            last_exc = exc
+            msg = str(exc)
+            is_transient = "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg
+            if is_transient and attempt < 3:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise
+
+    if response is None and last_exc is not None:
+        raise last_exc
 
     answer_text = (response.text or "").strip()
     usage = getattr(response, "usage_metadata", None)
     input_tokens = int(getattr(usage, "prompt_token_count", 0) or 0)
-    output_tokens = int(getattr(usage, "candidates_token_count", 0) or 0)
+    candidates_tokens = int(getattr(usage, "candidates_token_count", 0) or 0)
+    thoughts_tokens = int(getattr(usage, "thoughts_token_count", 0) or 0)
+    output_tokens = candidates_tokens + thoughts_tokens
     return answer_text, input_tokens, output_tokens
 
 

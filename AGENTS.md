@@ -2,7 +2,7 @@
 
 ## Project Overview
 Daily Brew is a submission-ready D2C coffee web application implementing:
-- **Part B (Brew Buddy AI Assistant):** Compares a naive full-knowledge-base baseline (`baseline.py`) against a BM25 top-K retrieval version (`optimized.py`) using the Gemini API (`gemini-2.5-flash-lite` by default).
+- **Part B (Brew Buddy AI Assistant):** Compares a naive full-knowledge-base baseline (`baseline.py`) against a BM25 top-K retrieval version (`optimized.py`) using the Gemini API (`gemini-3.5-flash-lite` by default).
 - **Part A (Product Page + Offer Banner):** Data-driven product pages rendered from separate JSON files (`data/products/*.json`) through a single reusable template (`templates/product.html`), paired with a date-gated offer banner (`data/offer.json`).
 
 ## Architecture
