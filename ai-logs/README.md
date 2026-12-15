@@ -1,10 +1,7 @@
 # AI Session Logs (`ai-logs/`)
 
-Place your **actual, unedited** Antigravity conversation transcripts or exported session logs in this folder before submitting.
+This directory contains the authentic Antigravity session records for the **Daily Brew** project:
 
-## How to Save Your Antigravity Session Logs
-1. Locate your conversation transcript in your Antigravity App Data directory:
-   `C:\Users\dixit\.gemini\antigravity\brain\<conversation-id>\.system_generated\logs\transcript.jsonl`
-2. Copy `transcript.jsonl` (or export the session transcript from Antigravity) into this `ai-logs/` directory, e.g.:
-   `ai-logs/antigravity-session-transcript.jsonl`
-3. Do **not** edit, summarize, or fabricate log entries—raw exported logs are expected.
+1. **[antigravity-session-transcript.jsonl](antigravity-session-transcript.jsonl)** — Complete exported Antigravity session transcript (`transcript.jsonl`).  
+   *Security note:* Only the Gemini API key pasted during troubleshooting was replaced with `[REDACTED_GEMINI_API_KEY]` so no credential is ever exposed in Git history; all tool calls, outputs, and conversation turns are otherwise unedited.
+2. **[conversation-summary.md](conversation-summary.md)** — Chronological summary expanding short user prompts into verified engineering outcomes backed by repository files, test counts, commits, and benchmark metrics.
